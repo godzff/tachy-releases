@@ -1,0 +1,16 @@
+[book]
+title = "Tachy 使用手册"
+authors = ["godzff"]
+language = "zh-CN"
+src = "src"
+
+[output.html]
+default-theme = "light"
+preferred-dark-theme = "navy"
+git-repository-url = "https://github.com/godzff/tachy-releases"
+site-url = "/tachy-releases/"
+additional-css = ["theme/tachy.css"]
+no-section-label = false
+
+[output.html.search]
+enable = true

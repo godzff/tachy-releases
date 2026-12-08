@@ -1,0 +1,36 @@
+/* Screenshots read as figures: a frame, a soft shadow and a caption line under them. */
+.content main img {
+  display: block;
+  max-width: 100%;
+  margin: 1.2em auto 0.4em;
+  border: 1px solid var(--table-border-color);
+  border-radius: 8px;
+  box-shadow: 0 6px 24px rgba(0, 0, 0, 0.12);
+}
+.content main img + em,
+.content main label + em {
+  display: block;
+  text-align: center;
+  font-size: 0.88em;
+  color: var(--sidebar-fg);
+  opacity: 0.8;
+  margin-bottom: 1.6em;
+}
+.content main img.inline-icon { display: inline; margin: 0; border: 0; box-shadow: none; }
+.todo-shot {
+  border: 2px dashed var(--quote-border);
+  border-radius: 8px;
+  padding: 1.6em 1em;
+  margin: 1.2em 0;
+  text-align: center;
+  color: var(--sidebar-fg);
+  opacity: 0.85;
+}
+.content main table { font-size: 0.95em; }
+kbd {
+  border: 1px solid var(--table-border-color);
+  border-bottom-width: 2px;
+  border-radius: 4px;
+  padding: 0 0.35em;
+  font-size: 0.9em;
+}
